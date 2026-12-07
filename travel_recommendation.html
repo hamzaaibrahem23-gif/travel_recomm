@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TravelRec - Your Travel Recommendation Companion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <a class="brand" href="travel_recommendation.html">
+        <span class="brand-mark">&#9992;</span> TravelRec
+      </a>
+      <nav class="nav-links">
+        <a href="travel_recommendation.html" class="active">Home</a>
+        <a href="about_us.html">About Us</a>
+        <a href="contact_us.html">Contact Us</a>
+      </nav>
+      <div class="search-area" id="search-area">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Try: beach, temple or country"
+          autocomplete="off"
+        />
+        <button id="search-btn" class="btn btn-primary">Search</button>
+        <button id="reset-btn" class="btn btn-outline">Reset</button>
+      </div>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Explore The World<br />With TravelRec</h1>
+        <p>
+          Your personal travel recommendation companion. Discover stunning
+          beaches, sacred temples, and unforgettable countries. Search for a
+          keyword like "beach", "temple", or "country" and let us inspire your
+          next adventure.
+        </p>
+        <a href="#results" class="btn btn-primary btn-lg">Start Exploring</a>
+        <div class="socials">
+          <a href="#" aria-label="Twitter">&#119124;</a>
+          <a href="#" aria-label="Facebook">&#119133;</a>
+          <a href="#" aria-label="Instagram">&#119137;</a>
+          <a href="#" aria-label="YouTube">&#119103;</a>
+        </div>
+      </div>
+    </section>
+
+    <main class="results-section" id="results">
+      <h2 class="section-title">Your Recommendations</h2>
+      <p class="section-subtitle">
+        Search above using keywords like <strong>beach</strong>,
+        <strong>temple</strong> or <strong>country</strong> to see curated
+        travel picks.
+      </p>
+      <div id="results-container" class="results-grid">
+        <div class="empty-state" id="empty-state">
+          <span class="empty-icon">&#128705;</span>
+          <p>No results yet. Enter a keyword above and hit Search!</p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>&#9992; TravelRec &mdash; Inspiring your journey, one destination at a time.</p>
+    </footer>
+
+    <script src="travel_recommendation.js"></script>
+  </body>
+</html>
