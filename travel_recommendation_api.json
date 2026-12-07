@@ -38,12 +38,12 @@
         "cities": [
           {
             "name": "Rio de Janeiro, Brazil",
-            "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqgamEC5FdNxwjAnNguHA-Vet8_881pC6kQKAPxDnVUA&s",
+            "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJiCUAlra7KUaHHI0YPs-UHTn-nbSaLbw731JBmKx23nILnsdae__P7HM&s=10",
             "description": "A lively city known for its stunning beaches, vibrant carnival celebrations, and iconic landmarks."
           },
           {
             "name": "São Paulo, Brazil",
-            "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl_T45KHo-_y7okY6GY5c59xfRcKe_epXpWL8v_HSF6A&s",
+            "imageUrl": "https://t3.ftcdn.net/jpg/00/97/06/32/360_F_97063254_4V9R7ZOOw0Yupv0lfB1Y1Cee4VhpHN5B.jpg",
             "description": "The financial hub with diverse culture, arts, and a vibrant nightlife."
           }
         ]
