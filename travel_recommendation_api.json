@@ -6,12 +6,12 @@
         "cities": [
           {
             "name": "Sydney, Australia",
-            "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiZkpXznJFgNlPI1RZmdOtIDg0ylpp_pI3hBZTvyljqvKZ63KdvSyK6nA&s=10",
+            "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Sydney_Opera_House_and_Harbour_Bridge_Dusk_%282%29_2019-06-21.jpg/330px-Sydney_Opera_House_and_Harbour_Bridge_Dusk_%282%29_2019-06-21.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
             "description": "A vibrant city known for its iconic landmarks like the Sydney Opera House and Sydney Harbour Bridge."
           },
           {
             "name": "Melbourne, Australia",
-            "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgjjirrewTjF1RL91VJozY-UF4JxEobw1ekpdelTp-obU1tM1_tt8O5Vjd&s=10",
+            "imageUrl": "https://media.istockphoto.com/id/600688368/photo/melbourne-central-business-district.jpg?s=612x612&w=0&k=20&c=12j3ZJGNpsk0yLfz6pbeI5rq-TsGYjmyK0J_crPz3hE=",
             "description": "A cultural hub famous for its art, food, and diverse neighborhoods."
           }
         ]
@@ -27,7 +27,7 @@
           },
           {
             "name": "Kyoto, Japan",
-            "imageUrl": "https://media.istockphoto.com/id/1477515044/photo/kyoto-japan-at-twilight-in-higashiyama.jpg?s=612x612&w=0&k=20&c=z6j9fNoCqGAZq7V3hmLKaaBxwrosna12uZDYthUb8Vw=",
+            "imageUrl": "https://media.istockphoto.com/id/1146262403/photo/woman-wearing-japanese-traditional-kimono-walking-at-historic-higashiyama-district-in-spring.jpg?s=612x612&w=0&k=20&c=0LOWlTmIxZBGblGZafxBWMnobeFW1_Yi0LdFZND2Lzg=",
             "description": "Known for its historic temples, gardens, and traditional tea houses."
           }
         ]
@@ -38,7 +38,7 @@
         "cities": [
           {
             "name": "Rio de Janeiro, Brazil",
-            "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJiCUAlra7KUaHHI0YPs-UHTn-nbSaLbw731JBmKx23nILnsdae__P7HM&s=10",
+            "imageUrl": "https://media.gettyimages.com/id/847316730/photo/sugarloaf-mountain-in-rio-de-janeiro-brazil.jpg?s=612x612&w=gi&k=20&c=EMc_c9B1kkrmqPjM-qfOb4F8F-bGcuMTe1qVz3NYtMM=",
             "description": "A lively city known for its stunning beaches, vibrant carnival celebrations, and iconic landmarks."
           },
           {
